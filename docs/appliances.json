@@ -1,18 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:29:01.414477+00:00",
+  "generated_at": "2026-12-03T06:25:55.163706+00:00",
   "cooker": [],
-  "chilled": [
-    {
-      "id": "v1|137944041795|0",
-      "label": "100cm cooker hood",
-      "model_query": "100cm cooker hood",
-      "grade": "A",
-      "raw_grade": "A1",
-      "price": 173.97,
-      "seller": "Appliances Direct",
-      "url": "https://www.ebay.co.uk/itm/137944041795?_skw=100cm+cooker+hood&hash=item201e1b0943:g:W2wAAeSw2n5q~s2F",
-      "title": "electriQ eiQ100CHABL GRADE A1 -  100cm Angled Chimney Cooker Hood A1/eiQ100CHABL",
-      "flag": ""
-    }
-  ]
+  "chilled": []
 }
